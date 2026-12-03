@@ -1,0 +1,15 @@
+---
+title: CV
+---
+
+<!-- put cv.pdf in files/ then uncomment this -->
+<!-- [download PDF](files/cv.pdf) -->
+
+## Education
+
+- PhD, Plant and Soil Sciences, University of Delaware (expected 2029)
+
+## Technical skills
+
+<!-- the stuff that doesn't fit on a resume: R, Arduino/C++, bash, field electronics, etc -->
+(coming soon)

@@ -1,0 +1,5 @@
+# for looking at drafts on my own computer:
+#   quarto preview --profile drafts
+# this puts the drafts in docs/ too, so do a plain quarto render before pushing!
+website:
+  draft-mode: visible

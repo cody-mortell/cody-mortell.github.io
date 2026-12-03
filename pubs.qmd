@@ -1,0 +1,17 @@
+---
+title: Papers & code
+---
+
+## Publications
+
+<!-- newest first, each with a DOI link -->
+(coming soon)
+
+## Software & data
+
+<!-- zenodo releases w/ DOI badges, first one = TDR logger firmware -->
+(coming soon)
+
+## GitHub
+
+My code is at [github.com/cody-mortell](https://github.com/cody-mortell).

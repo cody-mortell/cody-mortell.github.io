@@ -1,0 +1,7 @@
+---
+title: "privacy"
+---
+
+This site has no cookies, analytics, or tracking.
+
+The "rclone" Google app on this account is a personal tool I use to move my own files between Google Drive and my computers. It only accesses my own files, collects no data from anyone, and shares nothing.

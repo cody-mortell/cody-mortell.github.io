@@ -1,0 +1,16 @@
+---
+title: Cody Mortell
+---
+
+![](files/me.jpg){.bio-photo fig-alt="Me on a sidewalk with my daughter on my shoulders"}
+
+I'm a PhD candidate in Plant and Soil Sciences at the University of Delaware.
+Most of the real work in my research is building and fixing field instruments,
+and writing the code that gets their data into something usable.
+
+This site collects what I've built, fixed, and figured out, including plenty
+that never became a paper.
+
+[projects](projects.qmd) | [papers & code](pubs.qmd) | [field notes](notes.qmd) | [cv](cv.qmd)
+
+cmortell [at] gmail [dot] com

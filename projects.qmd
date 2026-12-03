@@ -1,0 +1,39 @@
+---
+title: Current projects
+---
+
+PhD work in the [Agroecology Lab](https://sites.udel.edu/ahuddell/) (Alex Huddell),
+Plant and Soil Sciences, University of Delaware. Expected May 2029.
+
+## Cover crops and N<sub>2</sub>O in sandy soils
+
+<!-- check with Alex before putting any figures up -->
+(more soon)
+
+### TDR soil moisture logger
+
+Arduino MKR WiFi 1010 + UART-to-SDI-12 + SD card on perfboard, reading Acclima probes.
+
+<!-- repo + DOI link here once it's up -->
+
+### Chamber QA/QC pipeline
+
+Daily pull from the chamber system to a server that emails a status report.
+
+<!-- repo link once it's cleaned up -->
+
+## Flax for biocomposites
+
+(more soon)
+
+## Farmworkers and climate change
+
+MS work in the [Erwin lab](https://www.annaerwin.org/),
+Agricultural, Environmental, and Sustainability Science, UT Rio Grande Valley.
+
+<!-- one paper out, more in progress -->
+(more soon)
+
+## Borders as political ecology
+
+(more soon)

@@ -1,0 +1,30 @@
+# site settings
+# build with: quarto render   (goes into docs/, github pages serves docs/)
+
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: Cody Mortell
+  navbar:
+    left:
+      - text: home
+        href: index.qmd
+      - text: projects
+        href: projects.qmd
+      - text: papers & code
+        href: pubs.qmd
+      - text: field notes
+        href: notes.qmd
+      - text: cv
+        href: cv.qmd
+  page-footer:
+    left: hand-built with Quarto
+    right: no cookies, no tracking
+
+format:
+  html:
+    theme: [default, style.scss]
+    toc: false
+    date-format: YYYY-MM-DD

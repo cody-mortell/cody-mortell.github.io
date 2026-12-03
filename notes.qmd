@@ -1,0 +1,11 @@
+---
+title: Field notes
+listing:
+  contents: notes
+  sort: date desc
+  type: default
+  fields: [date, title, description]
+---
+
+Occasional write-ups: repairs, installs, things I had to figure out
+that weren't worth a paper. Not on any schedule.

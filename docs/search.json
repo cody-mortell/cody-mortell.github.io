@@ -1,0 +1,149 @@
+[
+  {
+    "objectID": "pubs.html",
+    "href": "pubs.html",
+    "title": "Papers & code",
+    "section": "",
+    "text": "(coming soon)"
+  },
+  {
+    "objectID": "pubs.html#publications",
+    "href": "pubs.html#publications",
+    "title": "Papers & code",
+    "section": "",
+    "text": "(coming soon)"
+  },
+  {
+    "objectID": "pubs.html#software-data",
+    "href": "pubs.html#software-data",
+    "title": "Papers & code",
+    "section": "Software & data",
+    "text": "Software & data\n\n(coming soon)"
+  },
+  {
+    "objectID": "pubs.html#github",
+    "href": "pubs.html#github",
+    "title": "Papers & code",
+    "section": "GitHub",
+    "text": "GitHub\nMy code is at github.com/cody-mortell."
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "CV",
+    "section": "",
+    "text": "PhD, Plant and Soil Sciences, University of Delaware (expected 2029)"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "CV",
+    "section": "",
+    "text": "PhD, Plant and Soil Sciences, University of Delaware (expected 2029)"
+  },
+  {
+    "objectID": "cv.html#technical-skills",
+    "href": "cv.html#technical-skills",
+    "title": "CV",
+    "section": "Technical skills",
+    "text": "Technical skills\n\n(coming soon)"
+  },
+  {
+    "objectID": "notes/eosense-brainbox/index.html",
+    "href": "notes/eosense-brainbox/index.html",
+    "title": "Fixing an Eosense brainbox",
+    "section": "",
+    "text": "Last summer one of my field sites lost four Eosense brainboxes at once, plus the wifi chip on the multiplexer. I still don’t know exactly what happened, but my guess is a nearby lightning strike. In the moment I just threw money at it. I ordered replacement brainboxes and had my spare multiplexer overnighted from another site out of state, because I had no idea yet whether any of it could be fixed. Turns out it could, for not much money. I wish I’d tried the repair first, since it would have saved a lot of money and gotten everything running again sooner. So here’s how I tracked down what broke and how I fixed it.\nThe inside of the brainbox was a custom PCB attached to the inside of the box lid. The wire connector housings come out, allowing easier access. The housings are labeled on the PCB, so they are easy to replace into the right clip. Then, remove the PCB from the standoffs.\nOnce I had the board out, I recognized three of the parts right away: a Teensy 4.0 microcontroller, a Pololu MC33926 motor driver (#1212), and a DC/DC converter made by RECOM. There are also two fuses, F3 on the front and F1 on the back. That’s good news if you’re trying to fix one. Eosense designed the board itself (it says “AC Brain Board, IC002 Rev V3.0” on the back), but most of the parts doing the actual work are off-the-shelf modules you can buy and swap.\nHere’s what I used:"
+  },
+  {
+    "objectID": "notes/eosense-brainbox/index.html#figuring-out-what-died",
+    "href": "notes/eosense-brainbox/index.html#figuring-out-what-died",
+    "title": "Fixing an Eosense brainbox",
+    "section": "Figuring out what died",
+    "text": "Figuring out what died\nI started with the board unpowered and everything unplugged, using the Teensy’s G pin as ground for everything. First the fuse. In continuity mode it should beep and read about 1 Ω. Mine was fine.\nNext I checked resistance from the Teensy’s 3V pin to ground. On a healthy board this reads hundreds of ohms or OL. Mine read about 4 Ω, which is basically a dead short on the 3.3 V supply line. I also went around the connector pins, checking each one against ground to make sure none of the protection diodes had shorted. Some pins are supposed to read near 0 Ω because they’re ground (see the cheat sheet at the bottom). Everything else should read OL, and on my boards it did.\nThen I hooked up 12 V (USB still unplugged) and measured voltages, again with the black probe on ground:\n\nPololu VIN: about 12 V, so power was getting to the board\nTeensy 5V pin: about 5 V, so the RECOM was doing its job\nTeensy 3V pin: 0.523 V, way too low\n\nSo power was coming in fine and the RECOM was turning it into 5 V fine. The Teensy makes its own 3.3 V from that 5 V, so the problem was in the Teensy itself. A touch test confirmed it. With the power on, I touched each chip for a second, and the Teensy’s processor was hot even though it wasn’t doing anything. A shorted chip turns power straight into heat. (The RECOM and the motor driver run warm normally, so don’t let those fool you.)\nTo be sure, I plugged the Teensy into my laptop by itself. A working Teensy shows up as a new serial port. Mine didn’t, even after pressing the little white button that forces it into programming mode. It was dead. (On Linux, a good Teensy won’t show up either until you install the udev rules below, so don’t rely on this test alone.)"
+  },
+  {
+    "objectID": "notes/eosense-brainbox/index.html#swapping-the-teensy",
+    "href": "notes/eosense-brainbox/index.html#swapping-the-teensy",
+    "title": "Fixing an Eosense brainbox",
+    "section": "Swapping the Teensy",
+    "text": "Swapping the Teensy\nFlash the new Teensy before you solder anything, while it’s still loose on your desk. Buy the standard Teensy 4.0, not the “Lockable” version. Mine were about $24 + $10 in shipping from Sparkfun. To flash it, open Teensy Loader, go to File → Open HEX File, pick the Eosense .hex, and turn on Auto mode. Then plug the Teensy in and press the white button. It programs and reboots in a few seconds, and the red light goes off when it’s done.\nOn Linux, the red light came on and stayed on, but Teensy Loader never saw it. Linux needs PJRC’s udev rules before a program can talk to the Teensy:\nsudo curl -o /etc/udev/rules.d/00-teensy.rules https://www.pjrc.com/teensy/00-teensy.rules\nsudo udevadm control --reload-rules && sudo udevadm trigger\nAfter that it programmed right away. Don’t bother trying to talk to it over its own USB port, because it doesn’t answer there. The real test comes once it’s back on the board.\nThen the actual swap:\n\nCut the old one off. The Teensy is soldered onto two rows of header pins, and desoldering 28 pins at once isn’t happening. I cut the pins between the Teensy and the board with flush cutters, and the Teensy came right off.\nDesolder the stubs. That leaves a row of cut pins still soldered into the board. I pulled them out one at a time with the iron and cleaned up the holes. This is the worst part.\n\n\n\n\nThe dead Teensy, cut off the board. The cut pin stubs are still soldered in.\n\n\n\n\n\nClose-up of the pin stubs before desoldering.\n\n\n\nSolder in female header sockets instead of soldering the new Teensy straight to the board. If this ever happens again, the Teensy just pulls out and the next one pushes in.\n\n\n\n\nFemale header sockets soldered in where the Teensy used to be.\n\n\n\nCheck the 3V pad to ground again before plugging anything in. Mine wasn’t shorted anymore, so the short really was inside the old Teensy and not somewhere else on the board.\nPlug in the new Teensy, with the USB end facing the same way as the old one.\n\n\n\n\nThe new Teensy plugged into the sockets.\n\n\n\n\n\nSide view. The sockets raise the Teensy a bit, but it still fits in the box."
+  },
+  {
+    "objectID": "notes/eosense-brainbox/index.html#did-it-work",
+    "href": "notes/eosense-brainbox/index.html#did-it-work",
+    "title": "Fixing an Eosense brainbox",
+    "section": "Did it work?",
+    "text": "Did it work?\nEosense gave me a quick test that checks whether the brainbox boots and talks over its DATA line. Connect the brainbox to your computer with the single chamber cable and plug in the 12 V. In CoolTerm, go to Options, pick the chamber cable’s port (/dev/ttyUSB0 on Linux), and set 115200 baud, no parity, 1 stop bit. If you get “port not found”, restart CoolTerm so it rescans the ports. Click Connect, then unplug the 12 V and plug it back in. You should see BL START. I did, so the new Teensy was alive and talking through the board.\nThere’s one catch, though. Eosense also gave me a “Databox” command file during an earlier firmware update. You send it from CoolTerm (Connection → Send Text/Binary File, with “Convert non-printable characters” turned on), and the brainbox replies with its status. Here’s what my repaired board sent back:\n| ID/Serial#:    30000 / IC20230000\n| Chamber Type:  Not Set\n| Firmware Rev:  2.1.21 (2026/02/19)\n| No SDI12 programmed.\nThe firmware and hardware were fine, but the serial number, chamber type, and SDI-12 address were all gone. Those are stored on the Teensy itself, not in the .hex, so they went with the old one. There’s no way to type them back in, but Eosense sent me a command file that sets the ID. If you do this repair, ask them for one."
+  },
+  {
+    "objectID": "notes/eosense-brainbox/index.html#so-what-killed-them",
+    "href": "notes/eosense-brainbox/index.html#so-what-killed-them",
+    "title": "Fixing an Eosense brainbox",
+    "section": "So what killed them?",
+    "text": "So what killed them?\nFour boards died at the same time, and the wifi chip in the multiplexer died along with them. That multiplexer is connected to all of the brainboxes through the same wiring. My best guess is a surge coming in over that shared wiring, probably from a nearby lightning strike or a ground fault.\nEither way, the parts for this fix came to about $25 per board, plus about 4 hours of work each, and once you’ve done one the next one goes a lot faster. Fixing the multiplexer turned out to be even easier, and that’ll get its own post."
+  },
+  {
+    "objectID": "notes/eosense-brainbox/index.html#cheat-sheet",
+    "href": "notes/eosense-brainbox/index.html#cheat-sheet",
+    "title": "Fixing an Eosense brainbox",
+    "section": "Cheat sheet",
+    "text": "Cheat sheet\nFor the next person with a dead brainbox. All measurements are to the Teensy’s G pin.\nPower off\n\n\n\n\n\n\n\n\n\nTest\nMeter mode\nGood\nBad\n\n\n\n\nFuse\nContinuity\nBeeps, ~1 Ω\nNo beep: fuse blown\n\n\nD12 (by the RECOM)\nDiode\n~0.57 V one way, higher/OL reversed\n~0 V both ways: shorted\n\n\nTeensy 3V to G\nResistance\nHundreds of Ω or OL\nUnder 10 Ω: dead Teensy\n\n\nEach connector pin to G\nResistance\nOL\nUnder 10 Ω on a non-ground pin: shorted diode\n\n\n\nNormal near-0 Ω (ground) pins: COMMS *PRP, FAN *GRY, one AUX BWN pin, MOTOR *BLK and *. MOTOR GRY reads about 4 Ω both ways, and that’s normal.\nPower on (12 V, USB unplugged)\n\n\n\n\n\n\n\n\nPoint\nExpect\nIf wrong\n\n\n\n\nPololu VIN\n~12 V\nSupply or wiring\n\n\nTeensy 5V\n~5 V\nRECOM dead\n\n\nTeensy 3V\n~3.3 V\nTeensy dead\n\n\nPololu SF\n~3.3 V\nLow is expected if 3V is dead; otherwise the motor driver\n\n\n\nUsual disclaimer: opening up your brainbox and soldering on it probably voids any warranty, and you do it at your own risk. This is just what worked for me."
+  },
+  {
+    "objectID": "privacy.html",
+    "href": "privacy.html",
+    "title": "privacy",
+    "section": "",
+    "text": "This site has no cookies, analytics, or tracking.\nThe “rclone” Google app on this account is a personal tool I use to move my own files between Google Drive and my computers. It only accesses my own files, collects no data from anyone, and shares nothing."
+  },
+  {
+    "objectID": "notes.html",
+    "href": "notes.html",
+    "title": "Field notes",
+    "section": "",
+    "text": "Occasional write-ups: repairs, installs, things I had to figure out that weren’t worth a paper. Not on any schedule.\n\n\n\n\n\n\n\n\n\nFixing an Eosense brainbox\n\n\n\nTracing a lightning-killed Eosense brainbox to a dead Teensy 4.0, and swapping it.\n\n\n\n\n\n\n2026-11-19\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Cody Mortell",
+    "section": "",
+    "text": "I’m a PhD candidate in Plant and Soil Sciences at the University of Delaware. Most of the real work in my research is building and fixing field instruments, and writing the code that gets their data into something usable.\nThis site collects what I’ve built, fixed, and figured out, including plenty that never became a paper.\nprojects | papers & code | field notes | cv\ncmortell [at] gmail [dot] com"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Current projects",
+    "section": "",
+    "text": "PhD work in the Agroecology Lab (Alex Huddell), Plant and Soil Sciences, University of Delaware. Expected May 2029."
+  },
+  {
+    "objectID": "projects.html#cover-crops-and-n2o-in-sandy-soils",
+    "href": "projects.html#cover-crops-and-n2o-in-sandy-soils",
+    "title": "Current projects",
+    "section": "Cover crops and N2O in sandy soils",
+    "text": "Cover crops and N2O in sandy soils\n\n(more soon)\n\nTDR soil moisture logger\nArduino MKR WiFi 1010 + UART-to-SDI-12 + SD card on perfboard, reading Acclima probes.\n\n\n\nChamber QA/QC pipeline\nDaily pull from the chamber system to a server that emails a status report."
+  },
+  {
+    "objectID": "projects.html#flax-for-biocomposites",
+    "href": "projects.html#flax-for-biocomposites",
+    "title": "Current projects",
+    "section": "Flax for biocomposites",
+    "text": "Flax for biocomposites\n(more soon)"
+  },
+  {
+    "objectID": "projects.html#farmworkers-and-climate-change",
+    "href": "projects.html#farmworkers-and-climate-change",
+    "title": "Current projects",
+    "section": "Farmworkers and climate change",
+    "text": "Farmworkers and climate change\nMS work in the Erwin lab, Agricultural, Environmental, and Sustainability Science, UT Rio Grande Valley.\n\n(more soon)"
+  },
+  {
+    "objectID": "projects.html#borders-as-political-ecology",
+    "href": "projects.html#borders-as-political-ecology",
+    "title": "Current projects",
+    "section": "Borders as political ecology",
+    "text": "Borders as political ecology\n(more soon)"
+  }
+]
