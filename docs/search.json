@@ -63,6 +63,20 @@
     "text": "Skills\nField and bench: gas chambers, soil sampling, plant surveys, fencing, soldering, electronics repair, Arduino\nSoftware: R, Stata, ArcGIS, bash, some Python\nLanguages: English, Spanish (intermediate)"
   },
   {
+    "objectID": "notes.html",
+    "href": "notes.html",
+    "title": "Field notes",
+    "section": "",
+    "text": "Occasional write-ups: repairs, installs, things I had to figure out that weren’t worth a paper. Not on any schedule.\n\n\n\n\n\n\n\n\n\nFixing an Eosense brainbox\n\n\n\nTracing a lightning-killed Eosense brainbox to a dead Teensy 4.0, and swapping it.\n\n\n\n\n\n\n2026-11-19\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "privacy.html",
+    "href": "privacy.html",
+    "title": "privacy",
+    "section": "",
+    "text": "This site has no cookies, analytics, or tracking.\nThe “rclone” Google app on this account is a personal tool I use to move my own files between Google Drive and my computers. It only accesses my own files, collects no data from anyone, and shares nothing."
+  },
+  {
     "objectID": "notes/eosense-brainbox/index.html",
     "href": "notes/eosense-brainbox/index.html",
     "title": "Fixing an Eosense brainbox",
@@ -103,20 +117,6 @@
     "title": "Fixing an Eosense brainbox",
     "section": "Cheat sheet",
     "text": "Cheat sheet\nFor the next person with a dead brainbox. All measurements are to the Teensy’s G pin.\nPower off\n\n\n\n\n\n\n\n\n\nTest\nMeter mode\nGood\nBad\n\n\n\n\nFuse\nContinuity\nBeeps, ~1 Ω\nNo beep: fuse blown\n\n\nD12 (by the RECOM)\nDiode\n~0.57 V one way, higher/OL reversed\n~0 V both ways: shorted\n\n\nTeensy 3V to G\nResistance\nHundreds of Ω or OL\nUnder 10 Ω: dead Teensy\n\n\nEach connector pin to G\nResistance\nOL\nUnder 10 Ω on a non-ground pin: shorted diode\n\n\n\nNormal near-0 Ω (ground) pins: COMMS *PRP, FAN *GRY, one AUX BWN pin, MOTOR *BLK and *. MOTOR GRY reads about 4 Ω both ways, and that’s normal.\nPower on (12 V, USB unplugged)\n\n\n\n\n\n\n\n\nPoint\nExpect\nIf wrong\n\n\n\n\nPololu VIN\n~12 V\nSupply or wiring\n\n\nTeensy 5V\n~5 V\nRECOM dead\n\n\nTeensy 3V\n~3.3 V\nTeensy dead\n\n\nPololu SF\n~3.3 V\nLow is expected if 3V is dead; otherwise the motor driver\n\n\n\nUsual disclaimer: opening up your brainbox and soldering on it probably voids any warranty, and you do it at your own risk. This is just what worked for me."
-  },
-  {
-    "objectID": "privacy.html",
-    "href": "privacy.html",
-    "title": "privacy",
-    "section": "",
-    "text": "This site has no cookies, analytics, or tracking.\nThe “rclone” Google app on this account is a personal tool I use to move my own files between Google Drive and my computers. It only accesses my own files, collects no data from anyone, and shares nothing."
-  },
-  {
-    "objectID": "notes.html",
-    "href": "notes.html",
-    "title": "Field notes",
-    "section": "",
-    "text": "Occasional write-ups: repairs, installs, things I had to figure out that weren’t worth a paper. Not on any schedule.\n\n\n\n\n\n\n\n\n\nFixing an Eosense brainbox\n\n\n\nTracing a lightning-killed Eosense brainbox to a dead Teensy 4.0, and swapping it.\n\n\n\n\n\n\n2026-11-19\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "index.html",
