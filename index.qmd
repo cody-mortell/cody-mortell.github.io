@@ -4,13 +4,16 @@ title: Cody Mortell
 
 ![](files/me.jpg){.bio-photo fig-alt="Me on a sidewalk with my daughter on my shoulders"}
 
-I'm a PhD candidate in Plant and Soil Sciences at the University of Delaware.
-Most of the real work in my research is building and fixing field instruments,
-and writing the code that gets their data into something usable.
+I am a PhD candidate in Plant and Soil Sciences at the University of Delaware.
+I measure nitrous oxide emissions from farm fields. I build and repair
+instruments for that work.
 
-This site collects what I've built, fixed, and figured out, including plenty
-that never became a paper.
+Before graduate school I managed a coffee farm in Costa Rica, worked on a bison
+ranch in Nebraska, and planned conservation projects with farmers and ranchers
+in California.
+
+This site has my projects, papers, and field notes.
 
 [projects](projects.qmd) | [papers](pubs.qmd) | [field notes](notes.qmd) | [cv](cv.qmd)
 
-cmortell [at] gmail [dot] com
+cmortell [at] gmail [dot] com | [github](https://github.com/cody-mortell)
