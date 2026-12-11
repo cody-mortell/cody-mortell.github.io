@@ -5,7 +5,6 @@ date: 2026-12-11
 image: img/01-chambers.jpg
 format: html
 editor: visual
-draft: true
 description: "Getting data off two remote Eosense chamber systems every day, and knowing when something breaks."
 ---
 

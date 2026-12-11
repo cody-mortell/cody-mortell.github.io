@@ -63,11 +63,18 @@
     "text": "Skills\nField and bench: gas chambers, soil sampling, plant surveys, fencing, soldering, electronics repair, Arduino\nSoftware: R, Stata, ArcGIS, bash, some Python\nLanguages: English, Spanish (intermediate)"
   },
   {
+    "objectID": "notes/chamber-pipeline/index.html",
+    "href": "notes/chamber-pipeline/index.html",
+    "title": "QAQC on remote flux chambers",
+    "section": "",
+    "text": "I run automated soil gas chambers at two field sites, one in Delaware and one in North Carolina. Each site has 12 Eosense chambers, a multiplexer (the MX) that runs them, and LI-COR analyzers for N2O and CO2. The normal way to get the data is to drive to the site and download it. Both sites are far enough away that I’d have no idea what was going on between trips.\n\n\n\nChambers in the field.\n\n\nWe figured early on that remote access would be important. It turned out to be critical. Without it we probably would have missed most of the year.\nThe MX zips its finished files and uploads them to Google Drive every six hours over cell data. A server in the lab downloads them, checks them, and turns them into csv files. Every morning I get an email with the status of both sites and plots of the latest fluxes.\n\n\n\nThe analyzers, sitting on top of each other in a box in the field.\n\n\nThe first version ran on cron. It had problems on the MX, and when I tried to fix them I broke the sudo permissions. I had to rebuild the MX image from scratch. It runs on systemd timers now.\nThe MX can also reuse file names. I found that out when the SD card filled up. I never lost data from it, but now every file gets renamed with the site, the serial number, and the time of its first record.\nThe hardest part was reading the raw files. I had months of data and wanted to go through all of it at once, every day, without opening a program. I couldn’t find a description of the file format, so I had to work it out from the files.\nI expected the email to tell me when something broke, and it does. But at first it wasn’t always clear that a site was down, and sometimes it took a couple days of bad results for me to notice. I’ve since added checks that say so directly, so I get an email within an hour of a lost connection.\nWhat I didn’t expect was how useful it is to just see the data every day. I have a better sense of what’s going on in the field, and more time to think about it.\nI still have to drive out to fix things. The most annoying one is the LI-870, the CO2 analyzer. If the MX loses its connection, someone has to restart the analyzer by hand. A smart plug might fix that, along with some code to disconnect the USB. I’m still working on it.\nIf you’re setting up a system like this, expect things to go wrong constantly. You can’t prevent all of it, but you can keep the data safe and find out the same day.\nThe code is on GitHub."
+  },
+  {
     "objectID": "notes.html",
     "href": "notes.html",
     "title": "Field notes",
     "section": "",
-    "text": "Occasional write-ups: repairs, installs, things I had to figure out that weren’t worth a paper. Not on any schedule.\n\n\n\n\n\n\n\n\n\nFixing an Eosense brainbox\n\n\n\nTracing a lightning-killed Eosense brainbox to a dead Teensy 4.0, and swapping it.\n\n\n\n\n\n\n2026-11-19\n\n\n\n\n\nNo matching items"
+    "text": "Occasional write-ups: repairs, installs, things I had to figure out that weren’t worth a paper. Not on any schedule.\n\n\n\n\n\n\n\n\n\nQAQC on remote flux chambers\n\n\n\nGetting data off two remote Eosense chamber systems every day, and knowing when something breaks.\n\n\n\n\n\n\n2026-12-11\n\n\n\n\n\n\n\nFixing an Eosense brainbox\n\n\n\nTracing a lightning-killed Eosense brainbox to a dead Teensy 4.0, and swapping it.\n\n\n\n\n\n\n2026-11-19\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "privacy.html",
