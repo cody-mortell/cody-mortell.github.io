@@ -7,9 +7,88 @@ title: CV
 
 ## Education
 
-- PhD, Plant and Soil Sciences, University of Delaware (expected 2029)
+**PhD, Plant and Soil Sciences**, expected 2029\
+University of Delaware
 
-## Technical skills
+**MS, Agricultural, Environmental, and Sustainability Sciences**, 2025\
+University of Texas Rio Grande Valley\
+Thesis: Climate Change and the Field of Farm Labor in the Lower Rio Grande Valley, Texas
 
-<!-- the stuff that doesn't fit on a resume: R, Arduino/C++, bash, field electronics, etc -->
-(coming soon)
+**BS, Rangeland Ecology**, 2019\
+Colorado State University
+
+## Papers
+
+Mortell, C., Erwin, A., Ma, Z., Kim, D., Rodriquez, E., & Perez-Lugo, M. (2026). Farm workers and the structural basis of climate change perceptions. *Global Environmental Change*, 98, 103155. [link](https://doi.org/10.1016/j.gloenvcha.2026.103155)
+
+## Code
+
+[ira-data-pipeline](https://github.com/cody-mortell/ira-data-pipeline), 2026. Data transfer, parsing, and daily status emails for automated soil gas chambers.
+
+## Talks and posters
+
+**Flax production for composite applications in the eastern United States**\
+CANVAS, Portland, OR, November 2026
+
+**Nitrous oxide emissions following cover crop termination**\
+CANVAS, Portland, OR, November 2026
+
+**Cover crops, termination timing, and continuous N~2~O flux monitoring** (poster)\
+Delaware Ag Week, 2026
+
+**Climate change awareness among farm workers: insights into varying perceptions on the U.S.-Mexico border**\
+American Association of Geographers, March 2025
+
+**How forms of capital shape farm worker resilience amid socio-ecological change**\
+International Association for Society and Natural Resources, June 2024 (virtual)\
+UTRGV College of Science Annual Research Conference, April 2024 (poster)
+
+## Experience
+
+**Graduate research assistant**, 2025 to present\
+University of Delaware, Newark, DE\
+Run automated gas chambers at two field sites. Build and repair the instruments, and write the code that handles the data.
+
+**Graduate research assistant**, 2023 to 2025\
+University of Texas Rio Grande Valley, Edinburg, TX\
+Surveyed farm workers about climate change and COVID-19, and analyzed the results.
+
+**Survey statistician (intern)**, 2024 to 2025\
+USDA National Agricultural Statistics Service\
+Helped collect, check, and summarize farm survey data.
+
+**Farm manager**, 2022 to 2023\
+Finca del Cuatro Esquinas, Pérez Zeledón, Costa Rica\
+Ran a 5 ha organic coffee farm, with sheep to control weeds.
+
+**Ranch technician**, 2021 to 2022\
+Turner Institute of Ecoagriculture, McGinley Ranch, Gordon, NE\
+Moved and worked bison, built fence, and collected monitoring data.
+
+**Rangeland management specialist**, 2020 to 2021\
+USDA Natural Resources Conservation Service, Susanville, CA\
+Planned conservation projects with farmers and ranchers.
+
+**Co-founder and board president**, 2020 to 2021\
+Local Area Revitalization Project, Susanville, CA\
+Started and ran a co-op for small local farms, with a farmers market, community garden, and education farm.
+
+**Field crew lead**, 2019 to 2020\
+USDA Agricultural Research Service, Fort Collins, CO\
+Led a crew of seven collecting vegetation data for grazing experiments.
+
+**Botany intern**, 2018\
+US Forest Service, Ketchikan, AK\
+Surveyed invasive weeds and wrote the district's management plan for them.
+
+## Awards
+
+First place, Undergraduate Range Management Exam, Society for Range Management, 2019
+
+## Skills
+
+**Field and bench:** gas chambers, soil sampling, plant surveys, fencing, soldering, electronics repair, Arduino
+
+**Software:** R, Stata, ArcGIS, bash, some Python
+
+**Languages:** English, Spanish (intermediate)

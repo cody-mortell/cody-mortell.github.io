@@ -13,7 +13,7 @@ website:
         href: index.qmd
       - text: projects
         href: projects.qmd
-      - text: papers & code
+      - text: papers
         href: pubs.qmd
       - text: field notes
         href: notes.qmd

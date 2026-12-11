@@ -2,51 +2,65 @@
   {
     "objectID": "pubs.html",
     "href": "pubs.html",
-    "title": "Papers & code",
+    "title": "Papers",
     "section": "",
-    "text": "(coming soon)"
-  },
-  {
-    "objectID": "pubs.html#publications",
-    "href": "pubs.html#publications",
-    "title": "Papers & code",
-    "section": "",
-    "text": "(coming soon)"
-  },
-  {
-    "objectID": "pubs.html#software-data",
-    "href": "pubs.html#software-data",
-    "title": "Papers & code",
-    "section": "Software & data",
-    "text": "Software & data\n\n(coming soon)"
-  },
-  {
-    "objectID": "pubs.html#github",
-    "href": "pubs.html#github",
-    "title": "Papers & code",
-    "section": "GitHub",
-    "text": "GitHub\nMy code is at github.com/cody-mortell."
+    "text": "Mortell, C., Erwin, A., Ma, Z., Kim, D., Rodriquez, E., & Perez-Lugo, M. (2026). Farm workers and the structural basis of climate change perceptions. Global Environmental Change, 98, 103155. link"
   },
   {
     "objectID": "cv.html",
     "href": "cv.html",
     "title": "CV",
     "section": "",
-    "text": "PhD, Plant and Soil Sciences, University of Delaware (expected 2029)"
+    "text": "PhD, Plant and Soil Sciences, expected 2029\nUniversity of Delaware\nMS, Agricultural, Environmental, and Sustainability Sciences, 2025\nUniversity of Texas Rio Grande Valley\nThesis: Climate Change and the Field of Farm Labor in the Lower Rio Grande Valley, Texas\nBS, Rangeland Ecology, 2019\nColorado State University"
   },
   {
     "objectID": "cv.html#education",
     "href": "cv.html#education",
     "title": "CV",
     "section": "",
-    "text": "PhD, Plant and Soil Sciences, University of Delaware (expected 2029)"
+    "text": "PhD, Plant and Soil Sciences, expected 2029\nUniversity of Delaware\nMS, Agricultural, Environmental, and Sustainability Sciences, 2025\nUniversity of Texas Rio Grande Valley\nThesis: Climate Change and the Field of Farm Labor in the Lower Rio Grande Valley, Texas\nBS, Rangeland Ecology, 2019\nColorado State University"
   },
   {
-    "objectID": "cv.html#technical-skills",
-    "href": "cv.html#technical-skills",
+    "objectID": "cv.html#papers",
+    "href": "cv.html#papers",
     "title": "CV",
-    "section": "Technical skills",
-    "text": "Technical skills\n\n(coming soon)"
+    "section": "Papers",
+    "text": "Papers\nMortell, C., Erwin, A., Ma, Z., Kim, D., Rodriquez, E., & Perez-Lugo, M. (2026). Farm workers and the structural basis of climate change perceptions. Global Environmental Change, 98, 103155. link"
+  },
+  {
+    "objectID": "cv.html#code",
+    "href": "cv.html#code",
+    "title": "CV",
+    "section": "Code",
+    "text": "Code\nira-data-pipeline, 2026. Data transfer, parsing, and daily status emails for automated soil gas chambers."
+  },
+  {
+    "objectID": "cv.html#talks-and-posters",
+    "href": "cv.html#talks-and-posters",
+    "title": "CV",
+    "section": "Talks and posters",
+    "text": "Talks and posters\nFlax production for composite applications in the eastern United States\nCANVAS, Portland, OR, November 2026\nNitrous oxide emissions following cover crop termination\nCANVAS, Portland, OR, November 2026\nCover crops, termination timing, and continuous N2O flux monitoring (poster)\nDelaware Ag Week, 2026\nClimate change awareness among farm workers: insights into varying perceptions on the U.S.-Mexico border\nAmerican Association of Geographers, March 2025\nHow forms of capital shape farm worker resilience amid socio-ecological change\nInternational Association for Society and Natural Resources, June 2024 (virtual)\nUTRGV College of Science Annual Research Conference, April 2024 (poster)"
+  },
+  {
+    "objectID": "cv.html#experience",
+    "href": "cv.html#experience",
+    "title": "CV",
+    "section": "Experience",
+    "text": "Experience\nGraduate research assistant, 2025 to present\nUniversity of Delaware, Newark, DE\nRun automated gas chambers at two field sites. Build and repair the instruments, and write the code that handles the data.\nGraduate research assistant, 2023 to 2025\nUniversity of Texas Rio Grande Valley, Edinburg, TX\nSurveyed farm workers about climate change and COVID-19, and analyzed the results.\nSurvey statistician (intern), 2024 to 2025\nUSDA National Agricultural Statistics Service\nHelped collect, check, and summarize farm survey data.\nFarm manager, 2022 to 2023\nFinca del Cuatro Esquinas, Pérez Zeledón, Costa Rica\nRan a 5 ha organic coffee farm, with sheep to control weeds.\nRanch technician, 2021 to 2022\nTurner Institute of Ecoagriculture, McGinley Ranch, Gordon, NE\nMoved and worked bison, built fence, and collected monitoring data.\nRangeland management specialist, 2020 to 2021\nUSDA Natural Resources Conservation Service, Susanville, CA\nPlanned conservation projects with farmers and ranchers.\nCo-founder and board president, 2020 to 2021\nLocal Area Revitalization Project, Susanville, CA\nStarted and ran a co-op for small local farms, with a farmers market, community garden, and education farm.\nField crew lead, 2019 to 2020\nUSDA Agricultural Research Service, Fort Collins, CO\nLed a crew of seven collecting vegetation data for grazing experiments.\nBotany intern, 2018\nUS Forest Service, Ketchikan, AK\nSurveyed invasive weeds and wrote the district’s management plan for them."
+  },
+  {
+    "objectID": "cv.html#awards",
+    "href": "cv.html#awards",
+    "title": "CV",
+    "section": "Awards",
+    "text": "Awards\nFirst place, Undergraduate Range Management Exam, Society for Range Management, 2019"
+  },
+  {
+    "objectID": "cv.html#skills",
+    "href": "cv.html#skills",
+    "title": "CV",
+    "section": "Skills",
+    "text": "Skills\nField and bench: gas chambers, soil sampling, plant surveys, fencing, soldering, electronics repair, Arduino\nSoftware: R, Stata, ArcGIS, bash, some Python\nLanguages: English, Spanish (intermediate)"
   },
   {
     "objectID": "notes/eosense-brainbox/index.html",
@@ -109,7 +123,7 @@
     "href": "index.html",
     "title": "Cody Mortell",
     "section": "",
-    "text": "I’m a PhD candidate in Plant and Soil Sciences at the University of Delaware. Most of the real work in my research is building and fixing field instruments, and writing the code that gets their data into something usable.\nThis site collects what I’ve built, fixed, and figured out, including plenty that never became a paper.\nprojects | papers & code | field notes | cv\ncmortell [at] gmail [dot] com"
+    "text": "I’m a PhD candidate in Plant and Soil Sciences at the University of Delaware. Most of the real work in my research is building and fixing field instruments, and writing the code that gets their data into something usable.\nThis site collects what I’ve built, fixed, and figured out, including plenty that never became a paper.\nprojects | papers | field notes | cv\ncmortell [at] gmail [dot] com"
   },
   {
     "objectID": "projects.html",

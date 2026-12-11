@@ -1,17 +1,5 @@
 ---
-title: Papers & code
+title: Papers
 ---
 
-## Publications
-
-<!-- newest first, each with a DOI link -->
-(coming soon)
-
-## Software & data
-
-<!-- zenodo releases w/ DOI badges, first one = TDR logger firmware -->
-(coming soon)
-
-## GitHub
-
-My code is at [github.com/cody-mortell](https://github.com/cody-mortell).
+Mortell, C., Erwin, A., Ma, Z., Kim, D., Rodriquez, E., & Perez-Lugo, M. (2026). Farm workers and the structural basis of climate change perceptions. Global Environmental Change, 98, 103155. [link](https://doi.org/10.1016/j.gloenvcha.2026.103155)

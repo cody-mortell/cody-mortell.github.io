@@ -11,6 +11,6 @@ and writing the code that gets their data into something usable.
 This site collects what I've built, fixed, and figured out, including plenty
 that never became a paper.
 
-[projects](projects.qmd) | [papers & code](pubs.qmd) | [field notes](notes.qmd) | [cv](cv.qmd)
+[projects](projects.qmd) | [papers](pubs.qmd) | [field notes](notes.qmd) | [cv](cv.qmd)
 
 cmortell [at] gmail [dot] com
