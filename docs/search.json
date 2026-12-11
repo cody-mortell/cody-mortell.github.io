@@ -116,34 +116,34 @@
     "href": "projects.html",
     "title": "Current projects",
     "section": "",
-    "text": "PhD work in the Agroecology Lab (Alex Huddell), Plant and Soil Sciences, University of Delaware. Expected May 2029.\nCover crops can increase nitrous oxide emissions, and few studies have measured this in sandy soils. I compare fallow with cereal rye killed early or late, in no-till corn. Automated chambers measure emissions several times a day at one site in Delaware and one in North Carolina. The experiment runs through fall 2027."
+    "text": "PhD work in the Agroecology Lab (Alex Huddell), Plant and Soil Sciences, University of Delaware. Expected May 2029.\nCover crops can increase nitrous oxide emissions, and few studies have measured this in sandy soils. I compare fallow with cereal rye killed early or late, in no-till corn. Automated chambers measure emissions several times a day at one site in Delaware and one in North Carolina. The experiment runs through fall 2027.\n\n\nAn Arduino-based data logger for Acclima soil moisture sensors. It records to an SD card. (more soon)\n\n\n\nAutomated transfer, parsing, and daily status reports for soil gas chambers at two remote field sites.\ncode on GitHub"
   },
   {
-    "objectID": "projects.html#tdr-soil-moisture-logger",
-    "href": "projects.html#tdr-soil-moisture-logger",
+    "objectID": "projects.html#cover-crops-and-n2o-in-sandy-soils",
+    "href": "projects.html#cover-crops-and-n2o-in-sandy-soils",
     "title": "Current projects",
-    "section": "TDR soil moisture logger",
-    "text": "TDR soil moisture logger\nAn Arduino-based data logger for Acclima soil moisture sensors. It records to an SD card. (more soon)"
+    "section": "",
+    "text": "PhD work in the Agroecology Lab (Alex Huddell), Plant and Soil Sciences, University of Delaware. Expected May 2029.\nCover crops can increase nitrous oxide emissions, and few studies have measured this in sandy soils. I compare fallow with cereal rye killed early or late, in no-till corn. Automated chambers measure emissions several times a day at one site in Delaware and one in North Carolina. The experiment runs through fall 2027.\n\n\nAn Arduino-based data logger for Acclima soil moisture sensors. It records to an SD card. (more soon)\n\n\n\nAutomated transfer, parsing, and daily status reports for soil gas chambers at two remote field sites.\ncode on GitHub"
   },
   {
-    "objectID": "projects.html#chamber-qaqc-pipeline",
-    "href": "projects.html#chamber-qaqc-pipeline",
+    "objectID": "projects.html#flax-for-biocomposites",
+    "href": "projects.html#flax-for-biocomposites",
     "title": "Current projects",
-    "section": "Chamber QA/QC pipeline",
-    "text": "Chamber QA/QC pipeline\nAutomated transfer, parsing, and daily status reports for soil gas chambers at two remote field sites.\nhttps://github.com/cody-mortell/ira-data-pipeline\n\nFlax for biocomposites\nFlax fiber can reinforce composite materials. This work tests flax as a crop for the Delmarva Peninsula. (ongoing)\n\n\nFarm workers in South Texas\nMS work in the Erwin lab, Agricultural, Environmental, and Sustainability Science, UT Rio Grande Valley.\nIn 2024 we surveyed farm workers in the Lower Rio Grande Valley of Texas. Two papers came from the survey."
+    "section": "Flax for biocomposites",
+    "text": "Flax for biocomposites\nFlax fiber can reinforce composite materials. This work tests flax as a crop for the Delmarva Peninsula. (ongoing)"
   },
   {
-    "objectID": "projects.html#climate-change",
-    "href": "projects.html#climate-change",
+    "objectID": "projects.html#farm-workers-in-south-texas",
+    "href": "projects.html#farm-workers-in-south-texas",
     "title": "Current projects",
-    "section": "Climate Change",
-    "text": "Climate Change\nWe asked farm workers whether the region was getting hotter and whether climate change threatened them personally. Workers with more money, education, and social ties were more likely to say yes to both. They did not report knowing more about climate change than other workers.\nFarm workers and the structural basis of climate change perceptions, Global Environmental Change, 2026"
+    "section": "Farm workers in South Texas",
+    "text": "Farm workers in South Texas\nMS work in the Erwin lab, Agricultural, Environmental, and Sustainability Science, UT Rio Grande Valley.\nIn 2024 we surveyed farm workers in the Lower Rio Grande Valley of Texas. Two papers came from the survey.\n\nClimate Change\nWe asked farm workers whether the region was getting hotter and whether climate change threatened them personally. Workers with more money, education, and social ties were more likely to say yes to both. They did not report knowing more about climate change than other workers.\nFarm workers and the structural basis of climate change perceptions, Global Environmental Change, 2026\n\n\nResilience\nFarm workers were classed as essential and kept working through the pandemic. We asked the same workers what it cost them, what they did about it, and whether they had recovered by 2024. Manuscript in preparation."
   },
   {
-    "objectID": "projects.html#resilience",
-    "href": "projects.html#resilience",
+    "objectID": "projects.html#borders-as-political-ecology",
+    "href": "projects.html#borders-as-political-ecology",
     "title": "Current projects",
-    "section": "Resilience",
-    "text": "Resilience\nFarm workers were classed as essential and kept working through the pandemic. We asked the same 404 workers what it cost them, what they did about it, and whether they had recovered by 2024. Manuscript in preparation.\n\nBorders as political ecology\nA survey of residents in two border communities: La Joya, Texas, and Sost, Pakistan. It covers life near an international border and adaptation to climate change. Manuscript in preparation."
+    "section": "Borders as political ecology",
+    "text": "Borders as political ecology\nA survey of residents in two border communities: La Joya, Texas, and Sost, Pakistan. It covers life near an international border and adaptation to climate change. Manuscript in preparation."
   }
 ]
