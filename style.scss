@@ -6,7 +6,7 @@
 /* ---------- page ---------- */
 
 body {
-  background: #F4F1E8;
+  background: #FFFFFF;
   color: #111;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 17px;
@@ -46,11 +46,11 @@ img {
 
 code, pre {
   font-family: "Courier New", Courier, monospace;
-  background: #E8E4D8;
+  background: #EEEEEE;
 }
 pre {
   padding: 8px;
-  border: 1px solid #bbb;
+  border: 1px solid #999999;
   overflow-x: auto;
 }
 
@@ -59,7 +59,7 @@ pre {
 /* bootstrap really wants its own navbar, so some !importants */
 
 .navbar {
-  background: #000080 !important;
+  background: #003366 !important;
   padding: 6px 15px;
   font-family: Verdana, Arial, sans-serif;
 }
@@ -74,8 +74,8 @@ pre {
 }
 
 /* [brackets] around the links */
-.navbar .nav-link:before { content: "["; color: #aac; }
-.navbar .nav-link:after { content: "]"; color: #aac; }
+.navbar .nav-link:before { content: "["; color: #FFCC00; }
+.navbar .nav-link:after { content: "]"; color: #FFCC00; }
 
 
 /* ---------- footer ---------- */
@@ -83,6 +83,7 @@ pre {
 .nav-footer {
   font-family: Verdana, Arial, sans-serif;
   font-size: 13px;
+  background: #FFFFFF;
   color: #555;
   border-top: 2px groove #ccc;
   margin-top: 40px;
